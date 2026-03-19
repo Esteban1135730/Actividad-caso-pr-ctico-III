@@ -1,0 +1,24 @@
+{
+  "name": "omni-logistics-connect",
+  "version": "1.0.0",
+  "description": "Prototipo de arquitectura Broker + Mediator para Omni-Logistics Connect.",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "dev": "ts-node src/server.ts"
+  },
+  "keywords": [
+    "broker",
+    "mediator",
+    "architecture",
+    "logistics"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}

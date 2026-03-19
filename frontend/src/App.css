@@ -1,0 +1,310 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+  min-height: 100vh;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 2rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  color: #f8fafc;
+}
+
+.subtitle {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+.card {
+  background: #1e293b;
+  border-radius: 12px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.25rem;
+  border: 1px solid #334155;
+}
+
+.card h2 {
+  font-size: 1.1rem;
+  margin: 0 0 1rem 0;
+  color: #cbd5e1;
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  margin-bottom: 0.35rem;
+}
+
+.formRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: flex-end;
+}
+
+.field {
+  min-width: 220px;
+  max-width: 320px;
+}
+
+.input,
+.select {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #475569;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.select option {
+  background: #1e293b;
+}
+
+.btn {
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btnPrimary {
+  background: #3b82f6;
+  color: white;
+}
+
+.btnSecondary {
+  background: #475569;
+  color: white;
+}
+
+.status {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.status.success {
+  color: #86efac;
+}
+
+.status.error {
+  color: #fca5a5;
+}
+
+.logBox {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 8px;
+  padding: 1rem;
+  max-height: 220px;
+  overflow-y: auto;
+  font-family: ui-monospace, monospace;
+  font-size: 0.8rem;
+  color: #86efac;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+.logLine {
+  margin-bottom: 0.25rem;
+}
+
+.logTime {
+  color: #64748b;
+  margin-right: 0.5rem;
+}
+
+.fleet {
+  margin-bottom: 1rem;
+}
+
+.fleetHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.fleetActions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.fleetTitle {
+  font-weight: 700;
+  color: #cbd5e1;
+}
+
+.fleetGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(160px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.truckCard {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 0.75rem;
+}
+
+.truckIcon {
+  font-size: 2rem;
+  line-height: 1;
+  filter: grayscale(0%);
+}
+
+.truckIcon.ok {
+  color: #22c55e;
+}
+
+.truckIcon.bad {
+  color: #ef4444;
+}
+
+.truckMeta {
+  min-width: 0;
+}
+
+.truckId {
+  font-weight: 800;
+  color: #f8fafc;
+}
+
+.truckState {
+  font-size: 0.85rem;
+  margin-top: 0.1rem;
+}
+
+.truckState.ok {
+  color: #86efac;
+}
+
+.truckState.bad {
+  color: #fca5a5;
+}
+
+.truckSmall {
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+
+.queue {
+  background: #0f172a;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.queueTitle {
+  font-weight: 800;
+  color: #e2e8f0;
+  margin-bottom: 0.75rem;
+}
+
+.queueForm {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-end;
+  margin-bottom: 0.75rem;
+}
+
+.queueList {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(180px, 1fr));
+  gap: 0.5rem;
+}
+
+.queueItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid #334155;
+  border-radius: 10px;
+  padding: 0.5rem 0.75rem;
+  background: #1e293b;
+  min-width: 0;
+}
+
+.queueBadge {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  background: #334155;
+  color: #cbd5e1;
+  flex: 0 0 auto;
+}
+
+.queueId {
+  font-weight: 800;
+  color: #f8fafc;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.queueKg {
+  margin-left: auto;
+  color: #86efac;
+  font-weight: 800;
+  flex: 0 0 auto;
+}
+
+.queueHint {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .fleetGrid {
+    grid-template-columns: repeat(2, minmax(160px, 1fr));
+  }
+
+  .queueList {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .fleetGrid {
+    grid-template-columns: 1fr;
+  }
+}
